@@ -1,0 +1,3775 @@
+[
+ {
+  "md5": "10a9934e2ce0ee397fa26ae62d3f4ef3",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/8. 건물 외관/1. 인스타 건물외관.png",
+   "26.8.20.야놀자 호텔사진. 변경수정/12. 야놀자호텔 첫메인화면 사진순서/1. 인스타 건물외관.png"
+  ],
+  "cats": [
+   "exterior",
+   "main"
+  ],
+  "id": "exterior-001",
+  "width": 1127,
+  "height": 1600,
+  "file": "exterior-001.jpg",
+  "bytes": 242497
+ },
+ {
+  "md5": "78fd5dea4a5b383b1d1ede8a1cf33e48",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/8. 건물 외관/2. 인스타 정문 .png"
+  ],
+  "cats": [
+   "exterior"
+  ],
+  "id": "exterior-002",
+  "width": 1536,
+  "height": 1024,
+  "file": "exterior-002.jpg",
+  "bytes": 260192
+ },
+ {
+  "md5": "5e4ec00a0aae40254b082e854bcd3d40",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/8. 건물 외관/3. 외관 및 기타 .jpg"
+  ],
+  "cats": [
+   "exterior"
+  ],
+  "id": "exterior-003",
+  "width": 1600,
+  "height": 1066,
+  "file": "exterior-003.jpg",
+  "bytes": 349388
+ },
+ {
+  "md5": "dfdb5606f63b081879a45483a44d92eb",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/8. 건물 외관/4. 외관 및 기타 2.jpg"
+  ],
+  "cats": [
+   "exterior"
+  ],
+  "id": "exterior-004",
+  "width": 1600,
+  "height": 1066,
+  "file": "exterior-004.jpg",
+  "bytes": 304584
+ },
+ {
+  "md5": "9406306d2085a11674e8badb02dec42e",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/10. 리셉션 및 공용부/1.jpg"
+  ],
+  "cats": [
+   "lobby"
+  ],
+  "id": "lobby-001",
+  "width": 1600,
+  "height": 1066,
+  "file": "lobby-001.jpg",
+  "bytes": 418072
+ },
+ {
+  "md5": "0d2564156e077b21db50b609f1ca0647",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/10. 리셉션 및 공용부/2.jpg"
+  ],
+  "cats": [
+   "lobby"
+  ],
+  "id": "lobby-002",
+  "width": 1600,
+  "height": 1066,
+  "file": "lobby-002.jpg",
+  "bytes": 308568
+ },
+ {
+  "md5": "fbc19d50b0dc406f06f8d2c430571284",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/10. 리셉션 및 공용부/3.jpg"
+  ],
+  "cats": [
+   "lobby"
+  ],
+  "id": "lobby-003",
+  "width": 1600,
+  "height": 1066,
+  "file": "lobby-003.jpg",
+  "bytes": 232234
+ },
+ {
+  "md5": "dc74fa87b7791ea67613278ccaa7cc7d",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/10. 리셉션 및 공용부/4.jpg"
+  ],
+  "cats": [
+   "lobby"
+  ],
+  "id": "lobby-004",
+  "width": 1600,
+  "height": 1066,
+  "file": "lobby-004.jpg",
+  "bytes": 222594
+ },
+ {
+  "md5": "75b8425a11f4a815efcb201ba77676be",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/10. 리셉션 및 공용부/5.jpg"
+  ],
+  "cats": [
+   "lobby"
+  ],
+  "id": "lobby-005",
+  "width": 1600,
+  "height": 1066,
+  "file": "lobby-005.jpg",
+  "bytes": 255232
+ },
+ {
+  "md5": "6657563b4abdae5f0292637a57b326f1",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/10. 리셉션 및 공용부/6.jpg"
+  ],
+  "cats": [
+   "lobby"
+  ],
+  "id": "lobby-006",
+  "width": 1600,
+  "height": 1066,
+  "file": "lobby-006.jpg",
+  "bytes": 227225
+ },
+ {
+  "md5": "066939d9aea8f1c1eb35f4a6015b69b8",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/10. 리셉션 및 공용부/7.jpg"
+  ],
+  "cats": [
+   "lobby"
+  ],
+  "id": "lobby-007",
+  "width": 1600,
+  "height": 1066,
+  "file": "lobby-007.jpg",
+  "bytes": 202412
+ },
+ {
+  "md5": "28c828a024136107b8fb095e3621ec50",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/10. 리셉션 및 공용부/8.jpg"
+  ],
+  "cats": [
+   "lobby"
+  ],
+  "id": "lobby-008",
+  "width": 1600,
+  "height": 1066,
+  "file": "lobby-008.jpg",
+  "bytes": 189756
+ },
+ {
+  "md5": "966a7ee7d24e0c5ad43f988fee93a090",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/10. 리셉션 및 공용부/9.jpg"
+  ],
+  "cats": [
+   "lobby"
+  ],
+  "id": "lobby-009",
+  "width": 1600,
+  "height": 1066,
+  "file": "lobby-009.jpg",
+  "bytes": 224459
+ },
+ {
+  "md5": "6801525d40a67c3fc116c77d0a671537",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/11. 비품, 어매니티/1.jpg"
+  ],
+  "cats": [
+   "amenity"
+  ],
+  "id": "amenity-001",
+  "width": 1600,
+  "height": 1066,
+  "file": "amenity-001.jpg",
+  "bytes": 193025
+ },
+ {
+  "md5": "1db7664554e681db5f25e896ce242507",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/11. 비품, 어매니티/2.jpg"
+  ],
+  "cats": [
+   "amenity"
+  ],
+  "id": "amenity-002",
+  "width": 1600,
+  "height": 1066,
+  "file": "amenity-002.jpg",
+  "bytes": 250439
+ },
+ {
+  "md5": "5aeaf2a81ce106e879e920cb8c518fb6",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/11. 비품, 어매니티/3.jpg"
+  ],
+  "cats": [
+   "amenity"
+  ],
+  "id": "amenity-003",
+  "width": 1600,
+  "height": 1066,
+  "file": "amenity-003.jpg",
+  "bytes": 202292
+ },
+ {
+  "md5": "956bc083b8815a8459f92fbca42153be",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/11. 비품, 어매니티/4.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/24.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/26.jpg"
+  ],
+  "cats": [
+   "amenity",
+   "room-economy",
+   "room-standard"
+  ],
+  "id": "amenity-004",
+  "width": 1600,
+  "height": 1066,
+  "file": "amenity-004.jpg",
+  "bytes": 197526
+ },
+ {
+  "md5": "d5b434dcd6ddb1e854bfe1a830fb0063",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/13. 루비룸- 애견동반/11.png"
+  ],
+  "cats": [
+   "room-ruby-pet"
+  ],
+  "id": "room-ruby-pet-001",
+  "width": 1530,
+  "height": 1028,
+  "file": "room-ruby-pet-001.jpg",
+  "bytes": 148002
+ },
+ {
+  "md5": "55cc519dd09826df17a53c7f8bca4196",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/11 대표사진.jpg"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-001",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-economy-001.jpg",
+  "bytes": 183919
+ },
+ {
+  "md5": "ff1c91de89cfac61db0e06834fe8164d",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/12.jpg"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-002",
+  "width": 1105,
+  "height": 861,
+  "file": "room-economy-002.jpg",
+  "bytes": 124221
+ },
+ {
+  "md5": "1e4ff48824d230d0a819f17407b08734",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/13.png",
+   "26.5.14 인스타 인물 객실사진/6. 이코노미/2.png"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-003",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-economy-003.jpg",
+  "bytes": 235224
+ },
+ {
+  "md5": "51197858d2b7a9769d07e5e45d2aed6b",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/14.jpg"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-004",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-economy-004.jpg",
+  "bytes": 206014
+ },
+ {
+  "md5": "0fbc3feaa5fb3e549803b77025b158e4",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/15.jpg"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-005",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-economy-005.jpg",
+  "bytes": 235774
+ },
+ {
+  "md5": "a19642c551f8597f617db941c12e69c5",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/16.jpg"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-006",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-economy-006.jpg",
+  "bytes": 144560
+ },
+ {
+  "md5": "b557ac5a97055c8b9873f9c96a689d6f",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/17.jpg"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-007",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-economy-007.jpg",
+  "bytes": 236007
+ },
+ {
+  "md5": "7f47d81df02345f3deeff5fde38ce065",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/18.png"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-008",
+  "width": 1600,
+  "height": 1267,
+  "file": "room-economy-008.jpg",
+  "bytes": 187352
+ },
+ {
+  "md5": "97712c2f78314146cdc55d8d35df7a3c",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/19.jpg"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-009",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-economy-009.jpg",
+  "bytes": 185237
+ },
+ {
+  "md5": "bc5f0af6e039397d2f8e4607d45afff1",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/20.jpg"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-010",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-economy-010.jpg",
+  "bytes": 158042
+ },
+ {
+  "md5": "dee37f2620c22e7d077f7fd55f852362",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/21.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/30.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/20.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/11.jpg"
+  ],
+  "cats": [
+   "room-economy",
+   "room-standard",
+   "room-deluxe",
+   "room-twin"
+  ],
+  "id": "room-economy-011",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-economy-011.jpg",
+  "bytes": 245320
+ },
+ {
+  "md5": "9c2df7b460daaeaacfc54027ceebb26b",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/22.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/31.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/12.jpg"
+  ],
+  "cats": [
+   "room-economy",
+   "room-standard",
+   "room-twin"
+  ],
+  "id": "room-economy-012",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-economy-012.jpg",
+  "bytes": 252848
+ },
+ {
+  "md5": "cb96b4c37e4f91c1b29d3c5f4123031f",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/1. 이코노미 룸/23.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/29.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/18.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/10.jpg"
+  ],
+  "cats": [
+   "room-economy",
+   "room-standard",
+   "room-deluxe",
+   "room-twin"
+  ],
+  "id": "room-economy-013",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-economy-013.jpg",
+  "bytes": 204662
+ },
+ {
+  "md5": "a843acdf2393ed8d087257a2b3036240",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/11대표사진.jpg"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-001",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-standard-001.jpg",
+  "bytes": 163776
+ },
+ {
+  "md5": "158fb27938d08a31fe2714d5cd0db72d",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/12.jpg"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-002",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-standard-002.jpg",
+  "bytes": 192308
+ },
+ {
+  "md5": "8c82478f4b120a609cd39aea85bcfa62",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/13.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/12. 야놀자호텔 첫메인화면 사진순서/5.jpg"
+  ],
+  "cats": [
+   "room-standard",
+   "main"
+  ],
+  "id": "room-standard-003",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-standard-003.jpg",
+  "bytes": 169894
+ },
+ {
+  "md5": "c3590b7d41fbd882603b46d289bf51b0",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/14.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/6-1.jpg"
+  ],
+  "cats": [
+   "room-standard",
+   "room-deluxe"
+  ],
+  "id": "room-standard-004",
+  "width": 1132,
+  "height": 1006,
+  "file": "room-standard-004.jpg",
+  "bytes": 104928
+ },
+ {
+  "md5": "5a02fb6b4aed5e6a9bba33f6e8cecd63",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/15.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-005",
+  "width": 1600,
+  "height": 1200,
+  "file": "room-standard-005.jpg",
+  "bytes": 197117
+ },
+ {
+  "md5": "1bfa325da4693820fabaf776be569207",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/16-1.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-006",
+  "width": 1198,
+  "height": 801,
+  "file": "room-standard-006.jpg",
+  "bytes": 75669
+ },
+ {
+  "md5": "c25e32d56f9a81631509060495d5e65c",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/16.jpg"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-007",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-standard-007.jpg",
+  "bytes": 124080
+ },
+ {
+  "md5": "65b7a2d5f57b684d0cc9ea273ab0145a",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/17.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-008",
+  "width": 1600,
+  "height": 1200,
+  "file": "room-standard-008.jpg",
+  "bytes": 186050
+ },
+ {
+  "md5": "21b8e714e25f21b4ceacb798ca7b2e58",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/18-1.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-009",
+  "width": 1600,
+  "height": 877,
+  "file": "room-standard-009.jpg",
+  "bytes": 104449
+ },
+ {
+  "md5": "8ace09f01d28b5e870c62b8a67ede328",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/18.jpg"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-010",
+  "width": 1316,
+  "height": 997,
+  "file": "room-standard-010.jpg",
+  "bytes": 116124
+ },
+ {
+  "md5": "5da588e045f1d535888a048ccc029973",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/19.jpg"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-011",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-standard-011.jpg",
+  "bytes": 210808
+ },
+ {
+  "md5": "0e473d6727ae6dff7d0a97e08e16930d",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/20-1.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-012",
+  "width": 1198,
+  "height": 801,
+  "file": "room-standard-012.jpg",
+  "bytes": 72517
+ },
+ {
+  "md5": "c6cd07ee57244bef9cd836bfc1a59d52",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/20.jpg"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-013",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-standard-013.jpg",
+  "bytes": 164076
+ },
+ {
+  "md5": "f3ef327c8fdc44d4d004539a8d7dff7b",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/21.jpg"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-014",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-standard-014.jpg",
+  "bytes": 151585
+ },
+ {
+  "md5": "b99a170836d80f566242f868a1e93f02",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/22-1.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-015",
+  "width": 1198,
+  "height": 801,
+  "file": "room-standard-015.jpg",
+  "bytes": 73663
+ },
+ {
+  "md5": "e86583c0286eca8a18a1973f0b86604c",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/22.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/5-2.jpg"
+  ],
+  "cats": [
+   "room-standard",
+   "room-deluxe"
+  ],
+  "id": "room-standard-016",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-standard-016.jpg",
+  "bytes": 147839
+ },
+ {
+  "md5": "458ad95cc7f42a9d4fb705e0f3eb18a3",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/23.jpg"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-017",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-standard-017.jpg",
+  "bytes": 152808
+ },
+ {
+  "md5": "c239157ae2aebc03a0c9b2aad2dceaac",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/24.png",
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/5.png"
+  ],
+  "cats": [
+   "room-standard",
+   "room-deluxe"
+  ],
+  "id": "room-standard-018",
+  "width": 1535,
+  "height": 1024,
+  "file": "room-standard-018.jpg",
+  "bytes": 147939
+ },
+ {
+  "md5": "31b2ccdf2c542a196aa0e53fc77d35a5",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/25.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-019",
+  "width": 1198,
+  "height": 801,
+  "file": "room-standard-019.jpg",
+  "bytes": 64534
+ },
+ {
+  "md5": "363c32d12d50331f446c710eaffe1559",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/27.jpg"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-020",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-standard-020.jpg",
+  "bytes": 206877
+ },
+ {
+  "md5": "741cb274a7c4fc58ae9b32b55db5fd77",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/28.jpg"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-021",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-standard-021.jpg",
+  "bytes": 119127
+ },
+ {
+  "md5": "99231dd1709e4262793b37eec58a01ac",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/2. 스탠다드 (디자인 랜덤배정)/32.png",
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/11-3.png"
+  ],
+  "cats": [
+   "room-standard",
+   "room-deluxe"
+  ],
+  "id": "room-standard-022",
+  "width": 1600,
+  "height": 918,
+  "file": "room-standard-022.jpg",
+  "bytes": 113333
+ },
+ {
+  "md5": "74246100236feeeb23564698ff2943f5",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/1-1.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-001",
+  "width": 1600,
+  "height": 1065,
+  "file": "room-deluxe-001.jpg",
+  "bytes": 178215
+ },
+ {
+  "md5": "bb8010a0128a76c80b7989a28a750276",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/1-3.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/3.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/13.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/12. 야놀자호텔 첫메인화면 사진순서/3.jpg"
+  ],
+  "cats": [
+   "room-deluxe",
+   "room-twin",
+   "room-special",
+   "main"
+  ],
+  "id": "room-deluxe-002",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-deluxe-002.jpg",
+  "bytes": 165423
+ },
+ {
+  "md5": "f33fc7706b029abef31dab9a229ac108",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/1.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-003",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-003.jpg",
+  "bytes": 213483
+ },
+ {
+  "md5": "fbf57b4c563eba71fd612638dbfd3eb1",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/11-1.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-004",
+  "width": 1600,
+  "height": 1065,
+  "file": "room-deluxe-004.jpg",
+  "bytes": 234835
+ },
+ {
+  "md5": "1087ab153e5a8be212b2bac89c09a7b0",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/11-2.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-005",
+  "width": 1270,
+  "height": 1009,
+  "file": "room-deluxe-005.jpg",
+  "bytes": 112880
+ },
+ {
+  "md5": "de422e7ddc3aa1172299076da8013d8d",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/11.jpg",
+   "야놀자 포토샵보정/10.jpg"
+  ],
+  "cats": [
+   "room-deluxe",
+   "room"
+  ],
+  "id": "room-deluxe-006",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-006.jpg",
+  "bytes": 181437
+ },
+ {
+  "md5": "eb32b8e81985cebc6d27340a62b0b3f4",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/12.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-007",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-007.jpg",
+  "bytes": 154715
+ },
+ {
+  "md5": "f4e44102a9acd9e3cdb1c8b4e929f2c8",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/13-1.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/4-1.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/20.jpg"
+  ],
+  "cats": [
+   "room-deluxe",
+   "room-twin",
+   "room-special"
+  ],
+  "id": "room-deluxe-008",
+  "width": 1313,
+  "height": 866,
+  "file": "room-deluxe-008.jpg",
+  "bytes": 120363
+ },
+ {
+  "md5": "30ac5c3603bae72d2945e83db8445e28",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/13.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-009",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-009.jpg",
+  "bytes": 198891
+ },
+ {
+  "md5": "b6567a9f78483791a52e4ea0d082eac4",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/14.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-010",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-010.jpg",
+  "bytes": 292926
+ },
+ {
+  "md5": "fa937069ab7ec39723978c07fccbeb18",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/15.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-011",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-011.jpg",
+  "bytes": 190802
+ },
+ {
+  "md5": "8a1eb8cee5b9f36785b73f6888335a72",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/16.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-012",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-012.jpg",
+  "bytes": 215023
+ },
+ {
+  "md5": "98e13df7f5a54391765b7e9a73db4757",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/17.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/9.jpg"
+  ],
+  "cats": [
+   "room-deluxe",
+   "room-twin"
+  ],
+  "id": "room-deluxe-013",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-013.jpg",
+  "bytes": 147957
+ },
+ {
+  "md5": "b9b65854985250c4d04bea05efd79366",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/2-1.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-014",
+  "width": 1600,
+  "height": 1238,
+  "file": "room-deluxe-014.jpg",
+  "bytes": 248209
+ },
+ {
+  "md5": "d5dc37ef2b494307fc8d586d33a456d0",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/2-2.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-015",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-deluxe-015.jpg",
+  "bytes": 149601
+ },
+ {
+  "md5": "9f2b978ddafc428066d9ce32ff560334",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/2.jpg",
+   "야놀자 포토샵보정/11.jpg"
+  ],
+  "cats": [
+   "room-deluxe",
+   "room"
+  ],
+  "id": "room-deluxe-016",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-016.jpg",
+  "bytes": 145928
+ },
+ {
+  "md5": "c9ecba7a950aa153be5c96054c6e82b6",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/21.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-017",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-017.jpg",
+  "bytes": 156233
+ },
+ {
+  "md5": "075507cdf8f23e0029ef7b91acdd9bb2",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/22.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-018",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-018.jpg",
+  "bytes": 147557
+ },
+ {
+  "md5": "0ae725e29d70cc1a3c0cfc1310f7352c",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/23.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-019",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-019.jpg",
+  "bytes": 118232
+ },
+ {
+  "md5": "a0e142287183970059d7f77c9f56ce83",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/24.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-020",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-020.jpg",
+  "bytes": 212474
+ },
+ {
+  "md5": "044658d042e57ae821fcdc767850b1fa",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/25.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-021",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-deluxe-021.jpg",
+  "bytes": 260364
+ },
+ {
+  "md5": "e30e3242f8d8b7c103b6424873137261",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/3-1.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-022",
+  "width": 1600,
+  "height": 900,
+  "file": "room-deluxe-022.jpg",
+  "bytes": 153545
+ },
+ {
+  "md5": "34d61ee5d89cdc918b0bc8dc8d9a38a0",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/3. 티테이블의자.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-023",
+  "width": 1600,
+  "height": 900,
+  "file": "room-deluxe-023.jpg",
+  "bytes": 95517
+ },
+ {
+  "md5": "2a5acafdb63d09ca57f8ce7635fed148",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/3.jpg",
+   "야놀자 포토샵보정/8.jpg"
+  ],
+  "cats": [
+   "room-deluxe",
+   "room"
+  ],
+  "id": "room-deluxe-024",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-024.jpg",
+  "bytes": 210330
+ },
+ {
+  "md5": "9786d3385654a3f76c25770e263f944f",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/4-1.png",
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/9-1.png"
+  ],
+  "cats": [
+   "room-deluxe",
+   "room-twin"
+  ],
+  "id": "room-deluxe-025",
+  "width": 1198,
+  "height": 801,
+  "file": "room-deluxe-025.jpg",
+  "bytes": 79678
+ },
+ {
+  "md5": "df22dfd35140f06dfebebfbcba093a2d",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/4.jpg",
+   "야놀자 포토샵보정/9.jpg"
+  ],
+  "cats": [
+   "room-deluxe",
+   "room"
+  ],
+  "id": "room-deluxe-026",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-026.jpg",
+  "bytes": 175142
+ },
+ {
+  "md5": "d66c52d85e01c6190386a3f78da4294b",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/5-1.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-027",
+  "width": 1600,
+  "height": 1448,
+  "file": "room-deluxe-027.jpg",
+  "bytes": 287046
+ },
+ {
+  "md5": "3a1543aa8273989a36e837385f854b95",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/5.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-028",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-028.jpg",
+  "bytes": 244689
+ },
+ {
+  "md5": "61d0b641322403940510abffbbbde8a5",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/6-2.png",
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/9-2.png"
+  ],
+  "cats": [
+   "room-deluxe",
+   "room-twin"
+  ],
+  "id": "room-deluxe-029",
+  "width": 1198,
+  "height": 801,
+  "file": "room-deluxe-029.jpg",
+  "bytes": 92212
+ },
+ {
+  "md5": "8996dab033104aafa985ee5d966f93cd",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/6.jpg",
+   "야놀자 포토샵보정/7.jpg"
+  ],
+  "cats": [
+   "room-deluxe",
+   "room"
+  ],
+  "id": "room-deluxe-030",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-030.jpg",
+  "bytes": 144265
+ },
+ {
+  "md5": "42a6b15edb787af652847deb22e71cb2",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/7.jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-031",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-deluxe-031.jpg",
+  "bytes": 208767
+ },
+ {
+  "md5": "7f85214660cba0ebaa2b8286a473ec45",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/8 (1).jpg"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-032",
+  "width": 1156,
+  "height": 809,
+  "file": "room-deluxe-032.jpg",
+  "bytes": 74789
+ },
+ {
+  "md5": "cb21fa114ee3d8756ed906f701982232",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/5. 디럭스 (디자인 랜덤배정)/8-1.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-033",
+  "width": 1600,
+  "height": 1065,
+  "file": "room-deluxe-033.jpg",
+  "bytes": 180290
+ },
+ {
+  "md5": "436b550d8963aa05e65a578bc134555c",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/1대표사진.jpg"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-001",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-twin-001.jpg",
+  "bytes": 251691
+ },
+ {
+  "md5": "627c647e76a5087a477ffa2db68d88b6",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/2.jpg"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-002",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-twin-002.jpg",
+  "bytes": 208454
+ },
+ {
+  "md5": "e83b7cdeee403597c73eaba78cf768ed",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/4-2.png"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-003",
+  "width": 1600,
+  "height": 1065,
+  "file": "room-twin-003.jpg",
+  "bytes": 216912
+ },
+ {
+  "md5": "e684f2d390b5c70e22a7e947e664f075",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/4.jpg",
+   "야놀자 포토샵보정/13.jpg"
+  ],
+  "cats": [
+   "room-twin",
+   "room"
+  ],
+  "id": "room-twin-004",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-twin-004.jpg",
+  "bytes": 167810
+ },
+ {
+  "md5": "41a9364c776539150b6d71f5110a211b",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/5.jpg",
+   "야놀자 포토샵보정/12.jpg"
+  ],
+  "cats": [
+   "room-twin",
+   "room"
+  ],
+  "id": "room-twin-005",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-twin-005.jpg",
+  "bytes": 209788
+ },
+ {
+  "md5": "3db5e4f426df8f5a0f590bcadefbbfff",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/6-1.png"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-006",
+  "width": 1600,
+  "height": 1065,
+  "file": "room-twin-006.jpg",
+  "bytes": 148280
+ },
+ {
+  "md5": "47c803373ed233932324444ec52029e4",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/6.jpg"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-007",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-twin-007.jpg",
+  "bytes": 204574
+ },
+ {
+  "md5": "eccf01d50a0f76f80f6bf12d0fbb2ea2",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/7-1.png",
+   "26.5.14 인스타 인물 객실사진/4. 트윈/4n.png"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-008",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-twin-008.jpg",
+  "bytes": 332444
+ },
+ {
+  "md5": "390eea67f209c8356d1f61b033e940d7",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/7.jpg"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-009",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-twin-009.jpg",
+  "bytes": 209581
+ },
+ {
+  "md5": "05be3dd9186b70dbf86c528a7656050b",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/8-1.png"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-010",
+  "width": 1400,
+  "height": 933,
+  "file": "room-twin-010.jpg",
+  "bytes": 130812
+ },
+ {
+  "md5": "3991bd05d2b2226693050db085b4de5c",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/6. 트윈 룸/8.jpg"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-011",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-twin-011.jpg",
+  "bytes": 119366
+ },
+ {
+  "md5": "77d31e86a550b255e8e02c9ffecf473f",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/11대표사진.jpg",
+   "야놀자 포토샵보정/14.jpg"
+  ],
+  "cats": [
+   "room-special",
+   "room"
+  ],
+  "id": "room-special-001",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-special-001.jpg",
+  "bytes": 162306
+ },
+ {
+  "md5": "82f5aea7ad7ed6aa22735cb7eeb2cc8c",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/12.jpg",
+   "26.8.20.야놀자 호텔사진. 변경수정/12. 야놀자호텔 첫메인화면 사진순서/2.jpg"
+  ],
+  "cats": [
+   "room-special",
+   "main"
+  ],
+  "id": "room-special-002",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-special-002.jpg",
+  "bytes": 141998
+ },
+ {
+  "md5": "48c5773c060ba6957c32af62905aaca1",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/14.png"
+  ],
+  "cats": [
+   "room-special"
+  ],
+  "id": "room-special-003",
+  "width": 1600,
+  "height": 1135,
+  "file": "room-special-003.jpg",
+  "bytes": 175035
+ },
+ {
+  "md5": "7b523027a09dfabb2486f503786a8291",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/15.jpg"
+  ],
+  "cats": [
+   "room-special"
+  ],
+  "id": "room-special-004",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-special-004.jpg",
+  "bytes": 221472
+ },
+ {
+  "md5": "1c511925b04d94d0b4870fecc0cfa12d",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/16.png",
+   "26.5.14 인스타 인물 객실사진/5. 스페셜/3s.png"
+  ],
+  "cats": [
+   "room-special"
+  ],
+  "id": "room-special-005",
+  "width": 1537,
+  "height": 1023,
+  "file": "room-special-005.jpg",
+  "bytes": 197541
+ },
+ {
+  "md5": "9b4f17ecb410120293a64bffe95360d4",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/17.png",
+   "26.5.14 인스타 인물 객실사진/5. 스페셜/2s.png"
+  ],
+  "cats": [
+   "room-special"
+  ],
+  "id": "room-special-006",
+  "width": 1537,
+  "height": 1023,
+  "file": "room-special-006.jpg",
+  "bytes": 143939
+ },
+ {
+  "md5": "2356cebd762c04a23ed8ffe611963f34",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/18.jpg"
+  ],
+  "cats": [
+   "room-special"
+  ],
+  "id": "room-special-007",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-special-007.jpg",
+  "bytes": 91586
+ },
+ {
+  "md5": "a8d019ca22ea54a4c156fa3139a01f18",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/19.png",
+   "26.5.14 인스타 인물 객실사진/5. 스페셜/5.png"
+  ],
+  "cats": [
+   "room-special"
+  ],
+  "id": "room-special-008",
+  "width": 1464,
+  "height": 1024,
+  "file": "room-special-008.jpg",
+  "bytes": 144021
+ },
+ {
+  "md5": "7f39487787e9b523a162cf64704e8ab1",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/21.png",
+   "26.5.14 인스타 인물 객실사진/5. 스페셜/4s.png"
+  ],
+  "cats": [
+   "room-special"
+  ],
+  "id": "room-special-009",
+  "width": 1536,
+  "height": 1024,
+  "file": "room-special-009.jpg",
+  "bytes": 148057
+ },
+ {
+  "md5": "0ac8d2314ebeaee89d5f6b1f3b05b171",
+  "sources": [
+   "26.8.20.야놀자 호텔사진. 변경수정/7. 스페셜 룸/22.jpg"
+  ],
+  "cats": [
+   "room-special"
+  ],
+  "id": "room-special-010",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-special-010.jpg",
+  "bytes": 140274
+ },
+ {
+  "md5": "ea0edfc04fe6ad0bc713d47c671a9dc6",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/1.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-001",
+  "width": 1537,
+  "height": 1023,
+  "file": "photozone-mirror-001.jpg",
+  "bytes": 221100
+ },
+ {
+  "md5": "119d31ede7675151981e221cf3a65982",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/11.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-002",
+  "width": 1536,
+  "height": 1024,
+  "file": "photozone-mirror-002.jpg",
+  "bytes": 192995
+ },
+ {
+  "md5": "b87cb2026c02e84272c1ca9d7eaeb637",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/12.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-003",
+  "width": 1537,
+  "height": 1023,
+  "file": "photozone-mirror-003.jpg",
+  "bytes": 183665
+ },
+ {
+  "md5": "9b577452fef13e429a708ada07e16c8c",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/13.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-004",
+  "width": 1537,
+  "height": 1023,
+  "file": "photozone-mirror-004.jpg",
+  "bytes": 213657
+ },
+ {
+  "md5": "ae931889007f861fe5527eac18bfa6e0",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/14.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-005",
+  "width": 1537,
+  "height": 1023,
+  "file": "photozone-mirror-005.jpg",
+  "bytes": 207060
+ },
+ {
+  "md5": "f0ac8bbb09d28ca42f0403a342ee43c4",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/15.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-006",
+  "width": 1537,
+  "height": 1023,
+  "file": "photozone-mirror-006.jpg",
+  "bytes": 200608
+ },
+ {
+  "md5": "ae5ce26884b93ffebd373074f248e5fa",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/16.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-007",
+  "width": 1600,
+  "height": 1066,
+  "file": "photozone-mirror-007.jpg",
+  "bytes": 247882
+ },
+ {
+  "md5": "d9ffcfd6ac3c343b7eb78ed985458b77",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/17.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-008",
+  "width": 1600,
+  "height": 959,
+  "file": "photozone-mirror-008.jpg",
+  "bytes": 223523
+ },
+ {
+  "md5": "75cdb3600bf4a8696ebc33017211116d",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/2.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-009",
+  "width": 1537,
+  "height": 1023,
+  "file": "photozone-mirror-009.jpg",
+  "bytes": 192247
+ },
+ {
+  "md5": "8b1cd4c08e7a34a5237a6727c7734d69",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/3.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-010",
+  "width": 1536,
+  "height": 907,
+  "file": "photozone-mirror-010.jpg",
+  "bytes": 209271
+ },
+ {
+  "md5": "2d4807648a302fb4d98d3c7ea23ab2ea",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/4.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-011",
+  "width": 1537,
+  "height": 1023,
+  "file": "photozone-mirror-011.jpg",
+  "bytes": 193985
+ },
+ {
+  "md5": "8d805361c4a1ac5e190c9f7c84027c21",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/5.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-012",
+  "width": 1537,
+  "height": 1023,
+  "file": "photozone-mirror-012.jpg",
+  "bytes": 202506
+ },
+ {
+  "md5": "6fd0bcaff97777ba91bb16344ebbf8bf",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/6.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-013",
+  "width": 1537,
+  "height": 948,
+  "file": "photozone-mirror-013.jpg",
+  "bytes": 191246
+ },
+ {
+  "md5": "4b9ae83ca3d9ad87caca59e2a3ff31cf",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/7.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-014",
+  "width": 1536,
+  "height": 1024,
+  "file": "photozone-mirror-014.jpg",
+  "bytes": 192393
+ },
+ {
+  "md5": "60487b3501a575fd1f21dea3bc78ec06",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/8.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-015",
+  "width": 1597,
+  "height": 985,
+  "file": "photozone-mirror-015.jpg",
+  "bytes": 132941
+ },
+ {
+  "md5": "ce7b8f2f0f19d6a192682bc09c52db45",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/1. 거울포토존/9.png"
+  ],
+  "cats": [
+   "photozone-mirror"
+  ],
+  "id": "photozone-mirror-016",
+  "width": 1591,
+  "height": 988,
+  "file": "photozone-mirror-016.jpg",
+  "bytes": 194133
+ },
+ {
+  "md5": "6a46cafb7f640770710d84caa31eb8f8",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/1.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-034",
+  "width": 1537,
+  "height": 1023,
+  "file": "room-deluxe-034.jpg",
+  "bytes": 179169
+ },
+ {
+  "md5": "6b092041bb9deadddc714771cec24f2a",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/10.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-035",
+  "width": 1321,
+  "height": 1023,
+  "file": "room-deluxe-035.jpg",
+  "bytes": 177092
+ },
+ {
+  "md5": "195eadb87f1c0509137f77f77adfcb51",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/11.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-036",
+  "width": 1133,
+  "height": 918,
+  "file": "room-deluxe-036.jpg",
+  "bytes": 99631
+ },
+ {
+  "md5": "432214e657a40ff7638b2319121eea88",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/12_upscayl_2x_high-fidelity-4x.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-037",
+  "width": 1600,
+  "height": 1065,
+  "file": "room-deluxe-037.jpg",
+  "bytes": 161023
+ },
+ {
+  "md5": "2c4b589f3c475d939ed423d700acf18b",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/13.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-038",
+  "width": 1536,
+  "height": 1024,
+  "file": "room-deluxe-038.jpg",
+  "bytes": 145322
+ },
+ {
+  "md5": "9ccea8d554812c9638e9b76e16967976",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/14_upscayl_2x_high-fidelity-4x.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-039",
+  "width": 1600,
+  "height": 1241,
+  "file": "room-deluxe-039.jpg",
+  "bytes": 169721
+ },
+ {
+  "md5": "22e30609f7d5827b006d64348db636c5",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/2_upscayl_2x_high-fidelity-4x.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-040",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-deluxe-040.jpg",
+  "bytes": 159265
+ },
+ {
+  "md5": "148abe01dd416ac1a6bb851e1fbbd7e3",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/3.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-041",
+  "width": 1600,
+  "height": 1229,
+  "file": "room-deluxe-041.jpg",
+  "bytes": 138952
+ },
+ {
+  "md5": "a39eaec656cbb0ab19b959c982ad7786",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/4.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-042",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-deluxe-042.jpg",
+  "bytes": 230517
+ },
+ {
+  "md5": "cd3b735a2be77a9acddcac938e7dca2c",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/6.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-043",
+  "width": 1536,
+  "height": 1024,
+  "file": "room-deluxe-043.jpg",
+  "bytes": 206217
+ },
+ {
+  "md5": "0e9ed950f926cf5f937c0fb6156a9d20",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/7.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-044",
+  "width": 1143,
+  "height": 1024,
+  "file": "room-deluxe-044.jpg",
+  "bytes": 114500
+ },
+ {
+  "md5": "1a50ffdbfe5068514e911e8b59e93527",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/8.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-045",
+  "width": 1537,
+  "height": 1023,
+  "file": "room-deluxe-045.jpg",
+  "bytes": 156170
+ },
+ {
+  "md5": "b203c5c682b24210b27cf592d3784123",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/2. 디럭스/9.png"
+  ],
+  "cats": [
+   "room-deluxe"
+  ],
+  "id": "room-deluxe-046",
+  "width": 1131,
+  "height": 1024,
+  "file": "room-deluxe-046.jpg",
+  "bytes": 147649
+ },
+ {
+  "md5": "c01879b768dd4462d7f9f2d62d99deba",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/3. 스탠다드/1o.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-023",
+  "width": 1448,
+  "height": 1086,
+  "file": "room-standard-023.jpg",
+  "bytes": 157014
+ },
+ {
+  "md5": "d31ab9af887ced438f57891f88c030a0",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/3. 스탠다드/2o.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-024",
+  "width": 1448,
+  "height": 1086,
+  "file": "room-standard-024.jpg",
+  "bytes": 132416
+ },
+ {
+  "md5": "f522f047e9f7e372a85104ec7b80b044",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/3. 스탠다드/3o.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-025",
+  "width": 1448,
+  "height": 1086,
+  "file": "room-standard-025.jpg",
+  "bytes": 148343
+ },
+ {
+  "md5": "55d01588e5c2038b6671c9e64eadfcfd",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/3. 스탠다드/4o.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-026",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-standard-026.jpg",
+  "bytes": 126949
+ },
+ {
+  "md5": "05648e330ed7b797c949033866cb2efb",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/3. 스탠다드/5o.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-027",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-standard-027.jpg",
+  "bytes": 206125
+ },
+ {
+  "md5": "b1892968fa44e1b6aeb053e5afbb0c98",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/3. 스탠다드/6o.png"
+  ],
+  "cats": [
+   "room-standard"
+  ],
+  "id": "room-standard-028",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-standard-028.jpg",
+  "bytes": 171833
+ },
+ {
+  "md5": "c25064ba233e3c3fda6bd590eb1feef1",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/4. 트윈/1n.png"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-012",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-twin-012.jpg",
+  "bytes": 235146
+ },
+ {
+  "md5": "b57df8c002b493ecb7662cc8e36c57c8",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/4. 트윈/2n.png"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-013",
+  "width": 1600,
+  "height": 1355,
+  "file": "room-twin-013.jpg",
+  "bytes": 276264
+ },
+ {
+  "md5": "9f93459a54cda5fba55d50b3ae081ced",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/4. 트윈/3n.png"
+  ],
+  "cats": [
+   "room-twin"
+  ],
+  "id": "room-twin-014",
+  "width": 1537,
+  "height": 1023,
+  "file": "room-twin-014.jpg",
+  "bytes": 132116
+ },
+ {
+  "md5": "06a6764b330c15e0a734fcab8955ae55",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/5. 스페셜/1s.png"
+  ],
+  "cats": [
+   "room-special"
+  ],
+  "id": "room-special-011",
+  "width": 1441,
+  "height": 1023,
+  "file": "room-special-011.jpg",
+  "bytes": 124220
+ },
+ {
+  "md5": "6c87e54e54bbef4b95f06c5fd1cf460b",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/6. 이코노미/1.png"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-014",
+  "width": 1600,
+  "height": 1066,
+  "file": "room-economy-014.jpg",
+  "bytes": 152879
+ },
+ {
+  "md5": "28b3a3e5b56f40ac8cc8919d7b49b22a",
+  "sources": [
+   "26.5.14 인스타 인물 객실사진/6. 이코노미/3.png"
+  ],
+  "cats": [
+   "room-economy"
+  ],
+  "id": "room-economy-015",
+  "width": 1287,
+  "height": 1024,
+  "file": "room-economy-015.jpg",
+  "bytes": 124871
+ },
+ {
+  "md5": "3f24b034aabc181332fdcd6ef1b33082",
+  "sources": [
+   "야놀자 포토샵보정/1.jpg"
+  ],
+  "cats": [
+   "room"
+  ],
+  "id": "room-001",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-001.jpg",
+  "bytes": 130699
+ },
+ {
+  "md5": "e5341e8a9d571b53df468d1c761ca44c",
+  "sources": [
+   "야놀자 포토샵보정/2.jpg"
+  ],
+  "cats": [
+   "room"
+  ],
+  "id": "room-002",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-002.jpg",
+  "bytes": 222800
+ },
+ {
+  "md5": "705445683990c95c00cdc96420323d16",
+  "sources": [
+   "야놀자 포토샵보정/3.jpg"
+  ],
+  "cats": [
+   "room"
+  ],
+  "id": "room-003",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-003.jpg",
+  "bytes": 127663
+ },
+ {
+  "md5": "39e06dda62347873fa3a56d6a39c20e8",
+  "sources": [
+   "야놀자 포토샵보정/4.jpg"
+  ],
+  "cats": [
+   "room"
+  ],
+  "id": "room-004",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-004.jpg",
+  "bytes": 109263
+ },
+ {
+  "md5": "a9480ff7ff20de38ed270401279c0306",
+  "sources": [
+   "야놀자 포토샵보정/5.jpg"
+  ],
+  "cats": [
+   "room"
+  ],
+  "id": "room-005",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-005.jpg",
+  "bytes": 162381
+ },
+ {
+  "md5": "f5e5a5d286219d807667a69891cb8a47",
+  "sources": [
+   "야놀자 포토샵보정/6.jpg"
+  ],
+  "cats": [
+   "room"
+  ],
+  "id": "room-006",
+  "width": 1600,
+  "height": 1000,
+  "file": "room-006.jpg",
+  "bytes": 143477
+ },
+ {
+  "md5": "e2e8b117a7531d320aa0ae0dda352c16",
+  "sources": [
+   "동원/2026.06.01.(월) 동원/KakaoTalk_20260602_073831323.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-01",
+  "id": "staff-001",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-001.jpg",
+  "bytes": 158235
+ },
+ {
+  "md5": "4f2985752c861d22527a4c37f0e8d6e6",
+  "sources": [
+   "동원/2026.06.01.(월) 동원/KakaoTalk_20260602_073831323_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-01",
+  "id": "staff-002",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-002.jpg",
+  "bytes": 363507
+ },
+ {
+  "md5": "7018ad1b5178ff9db43a7843db3f1f55",
+  "sources": [
+   "동원/2026.06.01.(월) 동원/KakaoTalk_20260602_073831323_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-01",
+  "id": "staff-003",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-003.jpg",
+  "bytes": 420300
+ },
+ {
+  "md5": "492ba16bed0673d98bb061b676c12d2b",
+  "sources": [
+   "동원/2026.06.01.(월) 동원/KakaoTalk_20260602_073831323_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-01",
+  "id": "staff-004",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-004.jpg",
+  "bytes": 300492
+ },
+ {
+  "md5": "a5b4571c3682cbdc52881fae483d6d56",
+  "sources": [
+   "동원/2026.06.01.(월) 동원/KakaoTalk_20260602_073831323_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-01",
+  "id": "staff-005",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-005.jpg",
+  "bytes": 382466
+ },
+ {
+  "md5": "606ec7316c4a090cee9f1dde428f0c87",
+  "sources": [
+   "동원/2026.06.01.(월) 동원/KakaoTalk_20260602_073831323_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-01",
+  "id": "staff-006",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-006.jpg",
+  "bytes": 358837
+ },
+ {
+  "md5": "0acb45df572974dc2c52ba0525547e31",
+  "sources": [
+   "동원/2026.06.01.(월) 동원/KakaoTalk_20260602_073831323_06.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-01",
+  "id": "staff-007",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-007.jpg",
+  "bytes": 344692
+ },
+ {
+  "md5": "2d99e018ccae3e78fae9c0f1af703671",
+  "sources": [
+   "동원/2026.06.01.(월) 동원/KakaoTalk_20260602_073831323_07.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-01",
+  "id": "staff-008",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-008.jpg",
+  "bytes": 345450
+ },
+ {
+  "md5": "13135000d2ca4124d340c563d09d4328",
+  "sources": [
+   "동원/2026.06.01.(월) 동원/KakaoTalk_20260602_073831323_08.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-01",
+  "id": "staff-009",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-009.jpg",
+  "bytes": 324186
+ },
+ {
+  "md5": "ba89a280e41d5f9d9f0ed9d3b6274d6f",
+  "sources": [
+   "동원/2026.06.01.(월) 동원/KakaoTalk_20260602_073831323_09.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-01",
+  "id": "staff-010",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-010.jpg",
+  "bytes": 315576
+ },
+ {
+  "md5": "98293fbb109f93236f6885de2264491e",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-011",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-011.jpg",
+  "bytes": 184473
+ },
+ {
+  "md5": "c78cd25e118e0f756f6b765e5ab71132",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-012",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-012.jpg",
+  "bytes": 173970
+ },
+ {
+  "md5": "5f85b69c433abb880171c54a914e5bc8",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-013",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-013.jpg",
+  "bytes": 183360
+ },
+ {
+  "md5": "116404727a62b8dae3f2899b5435182e",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-014",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-014.jpg",
+  "bytes": 201096
+ },
+ {
+  "md5": "061182d2ff78440a12ad630cb0acc2f8",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-015",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-015.jpg",
+  "bytes": 217301
+ },
+ {
+  "md5": "491c56fb05569b667d2e75f6fb227353",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-016",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-016.jpg",
+  "bytes": 168264
+ },
+ {
+  "md5": "48b849baeef22d789294f11d6cef3b76",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644_06.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-017",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-017.jpg",
+  "bytes": 200525
+ },
+ {
+  "md5": "cd66de713c31b6ab99eeb94e95daded0",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644_07.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-018",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-018.jpg",
+  "bytes": 209595
+ },
+ {
+  "md5": "668216e21d459d287d0a03be5f51173a",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644_08.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-019",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-019.jpg",
+  "bytes": 186736
+ },
+ {
+  "md5": "730a140952b9c092887e7b5c1fbd1577",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644_09.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-020",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-020.jpg",
+  "bytes": 193450
+ },
+ {
+  "md5": "32ef227a7be5266db90cc9d2b1abc04b",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644_10.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-021",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-021.jpg",
+  "bytes": 206183
+ },
+ {
+  "md5": "5c00fdc43a33a5c9de9efcdf0a25014a",
+  "sources": [
+   "동원/2026.06.02.(화) 동원/KakaoTalk_20260603_075442644_11.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-02",
+  "id": "staff-022",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-022.jpg",
+  "bytes": 266150
+ },
+ {
+  "md5": "1a2a1838405553b11337c9cb199e359a",
+  "sources": [
+   "동원/2026.06.03.(수) 동원/KakaoTalk_20260604_073109017.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-03",
+  "id": "staff-023",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-023.jpg",
+  "bytes": 173995
+ },
+ {
+  "md5": "f353ea1b41ab269ddc7a7d5b2d4f0452",
+  "sources": [
+   "동원/2026.06.03.(수) 동원/KakaoTalk_20260604_073109017_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-03",
+  "id": "staff-024",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-024.jpg",
+  "bytes": 151743
+ },
+ {
+  "md5": "2644298c16160ae9f50909384c2b9e9c",
+  "sources": [
+   "동원/2026.06.03.(수) 동원/KakaoTalk_20260604_073109017_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-03",
+  "id": "staff-025",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-025.jpg",
+  "bytes": 179751
+ },
+ {
+  "md5": "cae0843e75f676d839dc7c34423a5bf7",
+  "sources": [
+   "동원/2026.06.03.(수) 동원/KakaoTalk_20260604_073109017_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-03",
+  "id": "staff-026",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-026.jpg",
+  "bytes": 154466
+ },
+ {
+  "md5": "f259e702079f046773b6d722546ca31e",
+  "sources": [
+   "동원/2026.06.03.(수) 동원/KakaoTalk_20260604_073109017_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-03",
+  "id": "staff-027",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-027.jpg",
+  "bytes": 165307
+ },
+ {
+  "md5": "5efc47c8ed8347cc4a236f29d723d351",
+  "sources": [
+   "동원/2026.06.03.(수) 동원/KakaoTalk_20260604_073109017_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-03",
+  "id": "staff-028",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-028.jpg",
+  "bytes": 168589
+ },
+ {
+  "md5": "6fc2c70c79cf458d819e4c5b9cf48f31",
+  "sources": [
+   "동원/2026.06.03.(수) 동원/KakaoTalk_20260604_073109017_06.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-03",
+  "id": "staff-029",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-029.jpg",
+  "bytes": 178493
+ },
+ {
+  "md5": "8721a7104cb2c595cf4d5a27b1157edd",
+  "sources": [
+   "동원/2026.06.03.(수) 동원/KakaoTalk_20260604_073109017_07.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-03",
+  "id": "staff-030",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-030.jpg",
+  "bytes": 183052
+ },
+ {
+  "md5": "4844d3a9ae1aa3eea31a93bd34285c50",
+  "sources": [
+   "동원/2026.06.03.(수) 동원/KakaoTalk_20260604_073109017_08.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-03",
+  "id": "staff-031",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-031.jpg",
+  "bytes": 182178
+ },
+ {
+  "md5": "694032251282ec441d39ab61890f7095",
+  "sources": [
+   "동원/2026.06.07.(일) 동원/KakaoTalk_20260608_070736979.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-07",
+  "id": "staff-032",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-032.jpg",
+  "bytes": 169868
+ },
+ {
+  "md5": "85c9f884a5ec75e8f338b6a975318229",
+  "sources": [
+   "동원/2026.06.07.(일) 동원/KakaoTalk_20260608_070736979_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-07",
+  "id": "staff-033",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-033.jpg",
+  "bytes": 211555
+ },
+ {
+  "md5": "68720687e6a77026105b12bd064a5d6f",
+  "sources": [
+   "동원/2026.06.07.(일) 동원/KakaoTalk_20260608_070736979_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-07",
+  "id": "staff-034",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-034.jpg",
+  "bytes": 151277
+ },
+ {
+  "md5": "91af307173658db43f4c51c315e0f468",
+  "sources": [
+   "동원/2026.06.07.(일) 동원/KakaoTalk_20260608_070736979_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-07",
+  "id": "staff-035",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-035.jpg",
+  "bytes": 173211
+ },
+ {
+  "md5": "d341d1c70ed83c904901a84b011dbd81",
+  "sources": [
+   "동원/2026.06.07.(일) 동원/KakaoTalk_20260608_070736979_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-07",
+  "id": "staff-036",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-036.jpg",
+  "bytes": 194554
+ },
+ {
+  "md5": "9ffe9ca43709da19d30c8b1af0c3308d",
+  "sources": [
+   "동원/2026.06.07.(일) 동원/KakaoTalk_20260608_070736979_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-07",
+  "id": "staff-037",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-037.jpg",
+  "bytes": 213623
+ },
+ {
+  "md5": "605371fcd9ac84965538f237d30fa681",
+  "sources": [
+   "동원/2026.06.07.(일) 동원/KakaoTalk_20260608_070736979_06.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-07",
+  "id": "staff-038",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-038.jpg",
+  "bytes": 181051
+ },
+ {
+  "md5": "4605278529431e5fe43134bc75a17a05",
+  "sources": [
+   "동원/2026.06.07.(일) 동원/KakaoTalk_20260608_070736979_07.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-07",
+  "id": "staff-039",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-039.jpg",
+  "bytes": 206537
+ },
+ {
+  "md5": "680ae0c04571c64cff62eea0c5c6b7a3",
+  "sources": [
+   "동원/2026.06.08.(월) 동원/KakaoTalk_20260609_073149629.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-08",
+  "id": "staff-040",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-040.jpg",
+  "bytes": 313461
+ },
+ {
+  "md5": "9a0ceef97a72ad35e61ced8a316ec182",
+  "sources": [
+   "동원/2026.06.08.(월) 동원/KakaoTalk_20260609_073149629_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-08",
+  "id": "staff-041",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-041.jpg",
+  "bytes": 359928
+ },
+ {
+  "md5": "44637a6ad9151b36351d88ee3a470f21",
+  "sources": [
+   "동원/2026.06.08.(월) 동원/KakaoTalk_20260609_073149629_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-08",
+  "id": "staff-042",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-042.jpg",
+  "bytes": 303081
+ },
+ {
+  "md5": "7518aeb0cd0d711832fb66ae7951cb6e",
+  "sources": [
+   "동원/2026.06.08.(월) 동원/KakaoTalk_20260609_073149629_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-08",
+  "id": "staff-043",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-043.jpg",
+  "bytes": 255450
+ },
+ {
+  "md5": "77a696a733bd5c2286027d5ce076c322",
+  "sources": [
+   "동원/2026.06.08.(월) 동원/KakaoTalk_20260609_073149629_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-08",
+  "id": "staff-044",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-044.jpg",
+  "bytes": 261517
+ },
+ {
+  "md5": "d8ce6898f42c58e5b5d5a8a62cfebcf5",
+  "sources": [
+   "동원/2026.06.08.(월) 동원/KakaoTalk_20260609_073149629_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-08",
+  "id": "staff-045",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-045.jpg",
+  "bytes": 150231
+ },
+ {
+  "md5": "6807db10aa92f5cd59361504789530c0",
+  "sources": [
+   "동원/2026.06.09.(화) 동원/KakaoTalk_20260610_073801122.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-09",
+  "id": "staff-046",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-046.jpg",
+  "bytes": 217665
+ },
+ {
+  "md5": "d4c1299a8c437caef1d7d49de4730892",
+  "sources": [
+   "동원/2026.06.09.(화) 동원/KakaoTalk_20260610_073801122_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-09",
+  "id": "staff-047",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-047.jpg",
+  "bytes": 230858
+ },
+ {
+  "md5": "1f2e507999f7a61e3533e3b535933cd4",
+  "sources": [
+   "동원/2026.06.09.(화) 동원/KakaoTalk_20260610_073801122_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-09",
+  "id": "staff-048",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-048.jpg",
+  "bytes": 254783
+ },
+ {
+  "md5": "01eacd53799fb6f85e3786946b7a8e01",
+  "sources": [
+   "동원/2026.06.09.(화) 동원/KakaoTalk_20260610_073801122_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-09",
+  "id": "staff-049",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-049.jpg",
+  "bytes": 156998
+ },
+ {
+  "md5": "67e994f59a1547c4434a2e5b9ced1095",
+  "sources": [
+   "동원/2026.06.09.(화) 동원/KakaoTalk_20260610_073801122_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-09",
+  "id": "staff-050",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-050.jpg",
+  "bytes": 269104
+ },
+ {
+  "md5": "11e38500a2063b6aab8b39f751d61578",
+  "sources": [
+   "동원/2026.06.09.(화) 동원/KakaoTalk_20260610_073801122_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-09",
+  "id": "staff-051",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-051.jpg",
+  "bytes": 350205
+ },
+ {
+  "md5": "afc23a4732e589ea9c16ecf9cd44083e",
+  "sources": [
+   "동원/2026.06.10.(수) 동원/KakaoTalk_20260611_072424034.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-10",
+  "id": "staff-052",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-052.jpg",
+  "bytes": 223020
+ },
+ {
+  "md5": "b042b3f41ecc0255705b7f31cb12a622",
+  "sources": [
+   "동원/2026.06.10.(수) 동원/KakaoTalk_20260611_072424034_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-10",
+  "id": "staff-053",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-053.jpg",
+  "bytes": 224473
+ },
+ {
+  "md5": "948cf0a5a75d187e828e04e60217498c",
+  "sources": [
+   "동원/2026.06.10.(수) 동원/KakaoTalk_20260611_072424034_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-10",
+  "id": "staff-054",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-054.jpg",
+  "bytes": 240959
+ },
+ {
+  "md5": "654ac93e333cfb3631a396831a72d20c",
+  "sources": [
+   "동원/2026.06.10.(수) 동원/KakaoTalk_20260611_072424034_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-10",
+  "id": "staff-055",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-055.jpg",
+  "bytes": 237288
+ },
+ {
+  "md5": "50006f15416d1f96c7ca49d072f9b9cf",
+  "sources": [
+   "동원/2026.06.10.(수) 동원/KakaoTalk_20260611_072424034_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-10",
+  "id": "staff-056",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-056.jpg",
+  "bytes": 180784
+ },
+ {
+  "md5": "618d0fbaf3344eb652588944d5974ade",
+  "sources": [
+   "동원/2026.06.10.(수) 동원/KakaoTalk_20260611_072424034_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-10",
+  "id": "staff-057",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-057.jpg",
+  "bytes": 196625
+ },
+ {
+  "md5": "2bf40d85af4b2f970fc1821a298d7261",
+  "sources": [
+   "동원/2026.06.10.(수) 동원/KakaoTalk_20260611_072424034_06.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-10",
+  "id": "staff-058",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-058.jpg",
+  "bytes": 189403
+ },
+ {
+  "md5": "8d950e674c8bc60e8dbd7560b346eddb",
+  "sources": [
+   "동원/2026.06.10.(수) 동원/KakaoTalk_20260611_072424034_07.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-10",
+  "id": "staff-059",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-059.jpg",
+  "bytes": 392994
+ },
+ {
+  "md5": "cee03fb99e1e1d436c63e35b6313adce",
+  "sources": [
+   "동원/2026.06.15.(월) 동원/KakaoTalk_20260616_074702201.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-15",
+  "id": "staff-060",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-060.jpg",
+  "bytes": 238022
+ },
+ {
+  "md5": "9c04a07d54368e02cd0e9b5545863d8b",
+  "sources": [
+   "동원/2026.06.15.(월) 동원/KakaoTalk_20260616_074702201_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-15",
+  "id": "staff-061",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-061.jpg",
+  "bytes": 278514
+ },
+ {
+  "md5": "77e2aa49d04814ed21854e500984a6ff",
+  "sources": [
+   "동원/2026.06.15.(월) 동원/KakaoTalk_20260616_074702201_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-15",
+  "id": "staff-062",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-062.jpg",
+  "bytes": 163068
+ },
+ {
+  "md5": "73c543dc125e51e700c009dcf6023fa3",
+  "sources": [
+   "동원/2026.06.15.(월) 동원/KakaoTalk_20260616_074702201_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-15",
+  "id": "staff-063",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-063.jpg",
+  "bytes": 197449
+ },
+ {
+  "md5": "835b035091473bf4b0e44c34e27abb93",
+  "sources": [
+   "동원/2026.06.15.(월) 동원/KakaoTalk_20260616_074702201_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-15",
+  "id": "staff-064",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-064.jpg",
+  "bytes": 331342
+ },
+ {
+  "md5": "a0e7d96393f5264177f888fcec1d75af",
+  "sources": [
+   "동원/2026.06.15.(월) 동원/KakaoTalk_20260616_074702201_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-15",
+  "id": "staff-065",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-065.jpg",
+  "bytes": 204352
+ },
+ {
+  "md5": "799f32c84fc255a95346ade7a4bc9f9d",
+  "sources": [
+   "동원/2026.06.15.(월) 동원/KakaoTalk_20260616_074702201_06.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-15",
+  "id": "staff-066",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-066.jpg",
+  "bytes": 165329
+ },
+ {
+  "md5": "503eb9a714fc10b6fc0c1636f0828ba0",
+  "sources": [
+   "동원/2026.06.15.(월) 동원/KakaoTalk_20260616_074702201_07.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-15",
+  "id": "staff-067",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-067.jpg",
+  "bytes": 192320
+ },
+ {
+  "md5": "545d70dc0c808661403be0c4de4e6359",
+  "sources": [
+   "동원/2026.06.16.(화) 동원/KakaoTalk_20260617_072631587.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-16",
+  "id": "staff-068",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-068.jpg",
+  "bytes": 203892
+ },
+ {
+  "md5": "c146682f511129e3a9fe5e0998984f67",
+  "sources": [
+   "동원/2026.06.16.(화) 동원/KakaoTalk_20260617_072631587_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-16",
+  "id": "staff-069",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-069.jpg",
+  "bytes": 339187
+ },
+ {
+  "md5": "164d34aeab9aa922a1f0dd0d37bbc430",
+  "sources": [
+   "동원/2026.06.16.(화) 동원/KakaoTalk_20260617_072631587_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-16",
+  "id": "staff-070",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-070.jpg",
+  "bytes": 289595
+ },
+ {
+  "md5": "ded7d019a85078006643f1b6ac6f0145",
+  "sources": [
+   "동원/2026.06.16.(화) 동원/KakaoTalk_20260617_072631587_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-16",
+  "id": "staff-071",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-071.jpg",
+  "bytes": 329666
+ },
+ {
+  "md5": "b50b397987a6b3cc9874ba2bc71a3952",
+  "sources": [
+   "동원/2026.06.16.(화) 동원/KakaoTalk_20260617_072631587_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-16",
+  "id": "staff-072",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-072.jpg",
+  "bytes": 146245
+ },
+ {
+  "md5": "157629d037ca1ba019352927ba238577",
+  "sources": [
+   "동원/2026.06.16.(화) 동원/KakaoTalk_20260617_072631587_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-16",
+  "id": "staff-073",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-073.jpg",
+  "bytes": 333877
+ },
+ {
+  "md5": "e24f0f158fe79afaf9eef5d37a8ad25c",
+  "sources": [
+   "동원/2026.06.16.(화) 동원/KakaoTalk_20260617_072631587_06.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-16",
+  "id": "staff-074",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-074.jpg",
+  "bytes": 185747
+ },
+ {
+  "md5": "7b385d93106cce4703c7116e81691324",
+  "sources": [
+   "동원/2026.06.16.(화) 동원/KakaoTalk_20260617_072631587_07.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-16",
+  "id": "staff-075",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-075.jpg",
+  "bytes": 187374
+ },
+ {
+  "md5": "903ab7228b7f3b39811d9b26105b4955",
+  "sources": [
+   "동원/2026.06.18.(목) 동원/KakaoTalk_20260619_061257006.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-18",
+  "id": "staff-076",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-076.jpg",
+  "bytes": 288168
+ },
+ {
+  "md5": "80a0d615864c3bdc8cfe1711f741420b",
+  "sources": [
+   "동원/2026.06.18.(목) 동원/KakaoTalk_20260619_061257006_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-18",
+  "id": "staff-077",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-077.jpg",
+  "bytes": 307497
+ },
+ {
+  "md5": "5598bfe077568ce988b8d4090a07bb19",
+  "sources": [
+   "동원/2026.06.18.(목) 동원/KakaoTalk_20260619_061257006_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-18",
+  "id": "staff-078",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-078.jpg",
+  "bytes": 262844
+ },
+ {
+  "md5": "0bb3f9901ce1dd936d30e3052ed632ab",
+  "sources": [
+   "동원/2026.06.18.(목) 동원/KakaoTalk_20260619_061257006_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-18",
+  "id": "staff-079",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-079.jpg",
+  "bytes": 265978
+ },
+ {
+  "md5": "eaee0e5128070e2f4e5dda4a03bf0486",
+  "sources": [
+   "동원/2026.06.18.(목) 동원/KakaoTalk_20260619_061257006_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-18",
+  "id": "staff-080",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-080.jpg",
+  "bytes": 205576
+ },
+ {
+  "md5": "1ebbe6751ad16ec74ac75a9138dae604",
+  "sources": [
+   "동원/2026.06.18.(목) 동원/KakaoTalk_20260619_061257006_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-18",
+  "id": "staff-081",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-081.jpg",
+  "bytes": 279838
+ },
+ {
+  "md5": "c5f4a6ae2af471e62fb8659cbf767448",
+  "sources": [
+   "동원/2026.06.18.(목) 동원/KakaoTalk_20260619_061257006_06.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-18",
+  "id": "staff-082",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-082.jpg",
+  "bytes": 287327
+ },
+ {
+  "md5": "62cc873bdda156f1b2044fae041c28ca",
+  "sources": [
+   "동원/2026.06.18.(목) 동원/KakaoTalk_20260619_061257006_07.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-18",
+  "id": "staff-083",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-083.jpg",
+  "bytes": 273795
+ },
+ {
+  "md5": "b47095f3ee3e9ab048743245ac9e8c45",
+  "sources": [
+   "동원/2026.06.18.(목) 동원/KakaoTalk_20260619_061257006_08.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-18",
+  "id": "staff-084",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-084.jpg",
+  "bytes": 254471
+ },
+ {
+  "md5": "0540e95281d200dfe1dcbb103e1ca650",
+  "sources": [
+   "동원/2026.06.18.(목) 동원/KakaoTalk_20260619_061257006_09.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-18",
+  "id": "staff-085",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-085.jpg",
+  "bytes": 312557
+ },
+ {
+  "md5": "a181f707fa59d8b7abfe5cc77429120f",
+  "sources": [
+   "동원/2026.06.18.(목) 동원/KakaoTalk_20260619_061257006_10.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-18",
+  "id": "staff-086",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-086.jpg",
+  "bytes": 208549
+ },
+ {
+  "md5": "f1da3b614d2f918049a145d1fd74b35d",
+  "sources": [
+   "동원/2026.06.22.(월) 동원/KakaoTalk_20260623_074459547.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-22",
+  "id": "staff-087",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-087.jpg",
+  "bytes": 229071
+ },
+ {
+  "md5": "0e11fcc633cd5389b700d788e8515e95",
+  "sources": [
+   "동원/2026.06.22.(월) 동원/KakaoTalk_20260623_074459547_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-22",
+  "id": "staff-088",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-088.jpg",
+  "bytes": 222610
+ },
+ {
+  "md5": "0c2c9b3cb6ee4826caf569f733125d87",
+  "sources": [
+   "동원/2026.06.22.(월) 동원/KakaoTalk_20260623_074459547_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-22",
+  "id": "staff-089",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-089.jpg",
+  "bytes": 235054
+ },
+ {
+  "md5": "a5dc42729350fdb523630ccd24dfc050",
+  "sources": [
+   "동원/2026.06.22.(월) 동원/KakaoTalk_20260623_074459547_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-22",
+  "id": "staff-090",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-090.jpg",
+  "bytes": 220255
+ },
+ {
+  "md5": "34bac79638af76146b0b9ce01db94172",
+  "sources": [
+   "동원/2026.06.22.(월) 동원/KakaoTalk_20260623_074459547_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-22",
+  "id": "staff-091",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-091.jpg",
+  "bytes": 219506
+ },
+ {
+  "md5": "ebb9666aae4483a71842ffaeb024fc06",
+  "sources": [
+   "동원/2026.06.22.(월) 동원/KakaoTalk_20260623_074459547_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-22",
+  "id": "staff-092",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-092.jpg",
+  "bytes": 203843
+ },
+ {
+  "md5": "f6a13cb2685334969afdb41e2e4afd42",
+  "sources": [
+   "동원/2026.06.22.(월) 동원/KakaoTalk_20260623_074459547_06.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-22",
+  "id": "staff-093",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-093.jpg",
+  "bytes": 287210
+ },
+ {
+  "md5": "92958fa5aeb21957b6a48abe188e753d",
+  "sources": [
+   "동원/2026.06.30.(화) 동원/KakaoTalk_20260701_072932125.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-30",
+  "id": "staff-094",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-094.jpg",
+  "bytes": 226072
+ },
+ {
+  "md5": "01fd026ac56ec7e740804f97196e1409",
+  "sources": [
+   "동원/2026.06.30.(화) 동원/KakaoTalk_20260701_072932125_01.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-30",
+  "id": "staff-095",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-095.jpg",
+  "bytes": 187903
+ },
+ {
+  "md5": "54ace76ec82806c45ba0fbad411ee4fa",
+  "sources": [
+   "동원/2026.06.30.(화) 동원/KakaoTalk_20260701_072932125_02.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-30",
+  "id": "staff-096",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-096.jpg",
+  "bytes": 157036
+ },
+ {
+  "md5": "b3fbd9c1b72485770b31965e5c307d2d",
+  "sources": [
+   "동원/2026.06.30.(화) 동원/KakaoTalk_20260701_072932125_03.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-30",
+  "id": "staff-097",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-097.jpg",
+  "bytes": 297300
+ },
+ {
+  "md5": "5d76775a7d4e28cb4649161e5f896852",
+  "sources": [
+   "동원/2026.06.30.(화) 동원/KakaoTalk_20260701_072932125_04.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-30",
+  "id": "staff-098",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-098.jpg",
+  "bytes": 200357
+ },
+ {
+  "md5": "919cf78d8f75e5fa9cff1bad3c906cfa",
+  "sources": [
+   "동원/2026.06.30.(화) 동원/KakaoTalk_20260701_072932125_05.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-30",
+  "id": "staff-099",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-099.jpg",
+  "bytes": 393022
+ },
+ {
+  "md5": "c51720d5958a29d169a54a645ae30f7d",
+  "sources": [
+   "동원/2026.06.30.(화) 동원/KakaoTalk_20260701_072932125_06.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-30",
+  "id": "staff-100",
+  "width": 1200,
+  "height": 1600,
+  "file": "staff-100.jpg",
+  "bytes": 400190
+ },
+ {
+  "md5": "222b9c75104bf08405a096584fef69e3",
+  "sources": [
+   "동원/2026.06.30.(화) 동원/KakaoTalk_20260701_072932125_07.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-30",
+  "id": "staff-101",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-101.jpg",
+  "bytes": 178808
+ },
+ {
+  "md5": "844b73cb06957100d9111db9270a8835",
+  "sources": [
+   "동원/2026.06.30.(화) 동원/KakaoTalk_20260701_072932125_08.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-30",
+  "id": "staff-102",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-102.jpg",
+  "bytes": 414158
+ },
+ {
+  "md5": "6f33a08421423cef12731eb48b26b1df",
+  "sources": [
+   "동원/2026.06.30.(화) 동원/KakaoTalk_20260701_072932125_09.jpg"
+  ],
+  "cats": [
+   "staff"
+  ],
+  "date": "2026-06-30",
+  "id": "staff-103",
+  "width": 1600,
+  "height": 1200,
+  "file": "staff-103.jpg",
+  "bytes": 281382
+ }
+]
