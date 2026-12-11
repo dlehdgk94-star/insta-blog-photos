@@ -4,6 +4,7 @@ import json, os, sys, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = (sys.argv[1] if len(sys.argv) > 1 else "").rstrip("/")
 CATS = {
+ "original":"사진촬영 원본(사진작가 아카이브 1~5)",
  "exterior":"건물 외관","lobby":"로비·복도·공용부","amenity":"어메니티·비품",
  "room-economy":"이코노미룸","room-standard":"스탠다드룸","room-deluxe":"디럭스룸",
  "room-twin":"트윈룸","room-special":"스페셜룸(3인 이상·가족)","room-ruby-pet":"루비룸(애견동반)",

@@ -2,7 +2,7 @@
  "title": "호텔인스타 본점(INSTA HOTEL, 수원) 블로그용 사진 목록",
  "hotel": "호텔인스타 본점 · 수원 영통 삼성디지털시티 인근 · instarhotel.com",
  "how_to_use": "블로그 글 내용에 맞는 사진을 description/tags로 골라 id와 url을 함께 적어주세요. 사진을 지어내지 말고 이 목록에 있는 url만 사용하세요.",
- "count": 257,
+ "count": 311,
  "photos": [
   {
    "id": "exterior-001",
@@ -3655,6 +3655,867 @@
    "size": "1600x1200",
    "url": "https://photos.instarhotel.com/photos/staff-103.jpg",
    "shot_date": "2026-06-30"
+  },
+  {
+   "id": "original-001",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "트윈 침대와 게이밍 의자가 있는 객실 전경 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0525)",
+   "tags": [
+    "객실",
+    "트윈",
+    "침대",
+    "게이밍의자",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-001.jpg"
+  },
+  {
+   "id": "original-002",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "PC 4대와 게이밍 의자, 침대 2개가 있는 PC 객실 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0526)",
+   "tags": [
+    "객실",
+    "PC",
+    "게이밍",
+    "게이밍의자",
+    "침대",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-002.jpg"
+  },
+  {
+   "id": "original-003",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "게이밍 PC 책상과 벽걸이 TV, 커피 테이블이 있는 객실 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0527)",
+   "tags": [
+    "객실",
+    "PC",
+    "게이밍",
+    "TV",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-003.jpg"
+  },
+  {
+   "id": "original-004",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "insta 주황 쿠션이 놓인 더블 침대 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0533)",
+   "tags": [
+    "객실",
+    "침대",
+    "쿠션",
+    "insta",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-004.jpg"
+  },
+  {
+   "id": "original-005",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "골드 테두리 조명 거울과 대리석 욕실, 욕조 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0534)",
+   "tags": [
+    "욕실",
+    "거울",
+    "대리석",
+    "욕조",
+    "조명",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-005.jpg"
+  },
+  {
+   "id": "original-006",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "대리석 벽의 골드 레인 샤워기 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0537)",
+   "tags": [
+    "욕실",
+    "샤워기",
+    "골드",
+    "대리석",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "세로",
+   "size": "1067x1600",
+   "url": "https://photos.instarhotel.com/photos/original-006.jpg"
+  },
+  {
+   "id": "original-007",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "HOTEL INSTA 베개와 insta 쿠션 클로즈업 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0539)",
+   "tags": [
+    "침대",
+    "베개",
+    "쿠션",
+    "insta",
+    "클로즈업",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-007.jpg"
+  },
+  {
+   "id": "original-008",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "insta 쿠션 2개가 놓인 침대 (세로) (사진작가 촬영 원본 · 아카이브 1 · 4F6A0540)",
+   "tags": [
+    "침대",
+    "쿠션",
+    "insta",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "세로",
+   "size": "1067x1600",
+   "url": "https://photos.instarhotel.com/photos/original-008.jpg"
+  },
+  {
+   "id": "original-009",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "골드 사각 세면대와 수전 클로즈업 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0548)",
+   "tags": [
+    "욕실",
+    "세면대",
+    "골드",
+    "클로즈업",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-009.jpg"
+  },
+  {
+   "id": "original-010",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "골드 레인 샤워기 (세로) (사진작가 촬영 원본 · 아카이브 1 · 4F6A0549)",
+   "tags": [
+    "욕실",
+    "샤워기",
+    "골드",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "세로",
+   "size": "1067x1600",
+   "url": "https://photos.instarhotel.com/photos/original-010.jpg"
+  },
+  {
+   "id": "original-011",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "비데 리모컨과 골드 휴지걸이 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0551)",
+   "tags": [
+    "욕실",
+    "비데",
+    "휴지걸이",
+    "골드",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-011.jpg"
+  },
+  {
+   "id": "original-012",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "주황 라운지 체어와 원형 테이블, 침대 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0554)",
+   "tags": [
+    "객실",
+    "의자",
+    "테이블",
+    "침대",
+    "insta",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-012.jpg"
+  },
+  {
+   "id": "original-013",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "주황 라운지 체어와 insta 쿠션 클로즈업 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0555)",
+   "tags": [
+    "객실",
+    "의자",
+    "쿠션",
+    "insta",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-013.jpg"
+  },
+  {
+   "id": "original-014",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "인스타 화면 액자와 침대, 원형 테이블이 있는 객실 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0558)",
+   "tags": [
+    "객실",
+    "침대",
+    "테이블",
+    "거울포토존",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-014.jpg"
+  },
+  {
+   "id": "original-015",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "화이트 웨인스코팅 벽과 더블 침대, 원형 조명 거울 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0562)",
+   "tags": [
+    "객실",
+    "침대",
+    "거울",
+    "웨인스코팅",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-015.jpg"
+  },
+  {
+   "id": "original-016",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "원형 조명 거울과 골드 세면대가 있는 욕실 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0566)",
+   "tags": [
+    "욕실",
+    "거울",
+    "세면대",
+    "골드",
+    "조명",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-016.jpg"
+  },
+  {
+   "id": "original-017",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "원형 조명 거울과 의자, 커피포트가 있는 객실 한쪽 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0568)",
+   "tags": [
+    "객실",
+    "거울",
+    "의자",
+    "커피포트",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-017.jpg"
+  },
+  {
+   "id": "original-018",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "의자 위 insta 쿠션 클로즈업 (사진작가 촬영 원본 · 아카이브 1 · 4F6A0571)",
+   "tags": [
+    "객실",
+    "의자",
+    "쿠션",
+    "insta",
+    "클로즈업",
+    "사진작가원본",
+    "아카이브1"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-018.jpg"
+  },
+  {
+   "id": "original-019",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "세면대 옆 샴푸·바디워시·컨디셔너 어메니티 (사진작가 촬영 원본 · 아카이브 2 · 4F6A0581)",
+   "tags": [
+    "욕실",
+    "어메니티",
+    "샴푸",
+    "바디워시",
+    "사진작가원본",
+    "아카이브2"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-019.jpg"
+  },
+  {
+   "id": "original-020",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "인스타 화면 액자와 더블 침대, 테이블이 있는 객실 (사진작가 촬영 원본 · 아카이브 2 · 4F6A0585)",
+   "tags": [
+    "객실",
+    "침대",
+    "테이블",
+    "거울포토존",
+    "사진작가원본",
+    "아카이브2"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-020.jpg"
+  },
+  {
+   "id": "original-021",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "원형 조명 거울과 화이트 침대가 있는 객실 입구 쪽 (사진작가 촬영 원본 · 아카이브 2 · 4F6A0587)",
+   "tags": [
+    "객실",
+    "침대",
+    "거울",
+    "입구",
+    "사진작가원본",
+    "아카이브2"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-021.jpg"
+  },
+  {
+   "id": "original-022",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "사각 조명 거울과 샤워부스가 있는 욕실 (사진작가 촬영 원본 · 아카이브 2 · 4F6A0593)",
+   "tags": [
+    "욕실",
+    "거울",
+    "샤워",
+    "조명",
+    "사진작가원본",
+    "아카이브2"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-022.jpg"
+  },
+  {
+   "id": "original-023",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "화이트 침대 위 insta 쿠션 (사진작가 촬영 원본 · 아카이브 2 · 4F6A0599)",
+   "tags": [
+    "침대",
+    "쿠션",
+    "insta",
+    "사진작가원본",
+    "아카이브2"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-023.jpg"
+  },
+  {
+   "id": "original-024",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "우드 벽 객실과 더블 침대, 인스타 화면 액자 (사진작가 촬영 원본 · 아카이브 2 · 4F6A0606)",
+   "tags": [
+    "객실",
+    "침대",
+    "우드",
+    "거울포토존",
+    "사진작가원본",
+    "아카이브2"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-024.jpg"
+  },
+  {
+   "id": "original-025",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "싱글 침대 2개와 PC 2대가 있는 우드 톤 객실 (사진작가 촬영 원본 · 아카이브 2 · 4F6A0610)",
+   "tags": [
+    "객실",
+    "트윈",
+    "PC",
+    "우드",
+    "사진작가원본",
+    "아카이브2"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-025.jpg"
+  },
+  {
+   "id": "original-026",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "우드 벽 트윈 침대와 insta 쿠션 (사진작가 촬영 원본 · 아카이브 2 · 4F6A0614)",
+   "tags": [
+    "객실",
+    "트윈",
+    "침대",
+    "우드",
+    "insta",
+    "사진작가원본",
+    "아카이브2"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-026.jpg"
+  },
+  {
+   "id": "original-027",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "insta 쿠션과 베개 클로즈업 (사진작가 촬영 원본 · 아카이브 2 · 4F6A0618)",
+   "tags": [
+    "침대",
+    "쿠션",
+    "insta",
+    "클로즈업",
+    "사진작가원본",
+    "아카이브2"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-027.jpg"
+  },
+  {
+   "id": "original-028",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "인스타 화면 액자 아래 침대와 체어, 원형 테이블 (사진작가 촬영 원본 · 아카이브 2 · 4F6A0622)",
+   "tags": [
+    "객실",
+    "침대",
+    "의자",
+    "테이블",
+    "거울포토존",
+    "사진작가원본",
+    "아카이브2"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-028.jpg"
+  },
+  {
+   "id": "original-029",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "게이밍 PC 모니터 2대와 키보드 (사진작가 촬영 원본 · 아카이브 3 · 4F6A0624)",
+   "tags": [
+    "객실",
+    "PC",
+    "게이밍",
+    "모니터",
+    "사진작가원본",
+    "아카이브3"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-029.jpg"
+  },
+  {
+   "id": "original-030",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "골드 원형 세면대와 대리석 벽 (사진작가 촬영 원본 · 아카이브 3 · 4F6A0625)",
+   "tags": [
+    "욕실",
+    "세면대",
+    "골드",
+    "대리석",
+    "사진작가원본",
+    "아카이브3"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-030.jpg"
+  },
+  {
+   "id": "original-031",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "욕조와 긴 세면대, 조명 거울이 있는 넓은 욕실 (사진작가 촬영 원본 · 아카이브 3 · 4F6A0640)",
+   "tags": [
+    "욕실",
+    "욕조",
+    "세면대",
+    "거울",
+    "사진작가원본",
+    "아카이브3"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-031.jpg"
+  },
+  {
+   "id": "original-032",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "서랍 속 수건과 BATHROOM SET (사진작가 촬영 원본 · 아카이브 3 · 4F6A0657)",
+   "tags": [
+    "어메니티",
+    "수건",
+    "서랍",
+    "사진작가원본",
+    "아카이브3"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-032.jpg"
+  },
+  {
+   "id": "original-033",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "커피포트와 커피잔, 티백 트레이 (사진작가 촬영 원본 · 아카이브 3 · 4F6A0658)",
+   "tags": [
+    "어메니티",
+    "커피포트",
+    "커피",
+    "차",
+    "사진작가원본",
+    "아카이브3"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-033.jpg"
+  },
+  {
+   "id": "original-034",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "벽걸이 헤어드라이어 (사진작가 촬영 원본 · 아카이브 3 · 4F6A0661)",
+   "tags": [
+    "어메니티",
+    "드라이어",
+    "사진작가원본",
+    "아카이브3"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-034.jpg"
+  },
+  {
+   "id": "original-035",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "우드 슬랫 벽과 침대 위 insta 쿠션 (사진작가 촬영 원본 · 아카이브 3 · 4F6A0665)",
+   "tags": [
+    "객실",
+    "침대",
+    "쿠션",
+    "우드",
+    "insta",
+    "사진작가원본",
+    "아카이브3"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-035.jpg"
+  },
+  {
+   "id": "original-036",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "인스타 화면 액자에 비친 객실과 침대 (사진작가 촬영 원본 · 아카이브 3 · 4F6A0669)",
+   "tags": [
+    "객실",
+    "침대",
+    "거울포토존",
+    "사진작가원본",
+    "아카이브3"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-036.jpg"
+  },
+  {
+   "id": "original-037",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "침대 위 HOTEL INSTA 룸키 카드 (사진작가 촬영 원본 · 아카이브 3 · 4F6A0672)",
+   "tags": [
+    "룸키",
+    "카드키",
+    "침대",
+    "사진작가원본",
+    "아카이브3"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-037.jpg"
+  },
+  {
+   "id": "original-038",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "HOTEL INSTA 자수 베개 클로즈업 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0676)",
+   "tags": [
+    "침대",
+    "베개",
+    "로고",
+    "클로즈업",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-038.jpg"
+  },
+  {
+   "id": "original-039",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "구겨진 침구 위 insta 쿠션 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0678)",
+   "tags": [
+    "침대",
+    "쿠션",
+    "insta",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-039.jpg"
+  },
+  {
+   "id": "original-040",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "PC 책상과 더블 침대, 원형 테이블이 있는 객실 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0681)",
+   "tags": [
+    "객실",
+    "PC",
+    "침대",
+    "테이블",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-040.jpg"
+  },
+  {
+   "id": "original-041",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "화이트 웨인스코팅 벽 더블 침대 객실 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0683)",
+   "tags": [
+    "객실",
+    "침대",
+    "웨인스코팅",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-041.jpg"
+  },
+  {
+   "id": "original-042",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "벽걸이 TV와 PC 2대, 인스타 화면 액자 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0684)",
+   "tags": [
+    "객실",
+    "PC",
+    "TV",
+    "거울포토존",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-042.jpg"
+  },
+  {
+   "id": "original-043",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "대리석 벽과 골드 육각 조명 거울, 욕조 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0687)",
+   "tags": [
+    "욕실",
+    "거울",
+    "대리석",
+    "욕조",
+    "골드",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-043.jpg"
+  },
+  {
+   "id": "original-044",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "인스타 화면 액자와 더블 침대 객실 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0691)",
+   "tags": [
+    "객실",
+    "침대",
+    "거울포토존",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-044.jpg"
+  },
+  {
+   "id": "original-045",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "거울 벽과 TV, 더블 침대 객실 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0697)",
+   "tags": [
+    "객실",
+    "침대",
+    "거울",
+    "TV",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-045.jpg"
+  },
+  {
+   "id": "original-046",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "골드 원형 거울과 세면대, 샤워기가 있는 욕실 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0705)",
+   "tags": [
+    "욕실",
+    "거울",
+    "세면대",
+    "샤워",
+    "골드",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-046.jpg"
+  },
+  {
+   "id": "original-047",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "네이비·골드 몰딩 벽과 더블 침대, 원형 테이블 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0707)",
+   "tags": [
+    "객실",
+    "침대",
+    "테이블",
+    "네이비",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-047.jpg"
+  },
+  {
+   "id": "original-048",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "네이비·골드 몰딩 벽 더블 침대 객실 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0709)",
+   "tags": [
+    "객실",
+    "침대",
+    "네이비",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-048.jpg"
+  },
+  {
+   "id": "original-049",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "사각 조명 거울과 샤워기, 세면대 욕실 (사진작가 촬영 원본 · 아카이브 4 · 4F6A0718)",
+   "tags": [
+    "욕실",
+    "거울",
+    "샤워",
+    "세면대",
+    "사진작가원본",
+    "아카이브4"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-049.jpg"
+  },
+  {
+   "id": "original-050",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "와인과 와인잔, 샌드위치가 놓인 테이블 (사진작가 촬영 원본 · 아카이브 5 · 4F6A0740)",
+   "tags": [
+    "와인",
+    "음식",
+    "테이블",
+    "분위기",
+    "사진작가원본",
+    "아카이브5"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-050.jpg"
+  },
+  {
+   "id": "original-051",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "MESONIE 어메니티 보틀 4종 (사진작가 촬영 원본 · 아카이브 5 · 4F6A0750)",
+   "tags": [
+    "어메니티",
+    "샴푸",
+    "브랜드",
+    "사진작가원본",
+    "아카이브5"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-051.jpg"
+  },
+  {
+   "id": "original-052",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "주황 insta 쿠션 의자가 있는 대기 공간 (사진작가 촬영 원본 · 아카이브 5 · 4F6A0761)",
+   "tags": [
+    "로비",
+    "공용부",
+    "의자",
+    "insta",
+    "사진작가원본",
+    "아카이브5"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-052.jpg"
+  },
+  {
+   "id": "original-053",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "대리석 로비와 HOTEL INSTA 간판, 키오스크 (사진작가 촬영 원본 · 아카이브 5 · 4F6A0765)",
+   "tags": [
+    "로비",
+    "간판",
+    "키오스크",
+    "대리석",
+    "사진작가원본",
+    "아카이브5"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-053.jpg"
+  },
+  {
+   "id": "original-054",
+   "category": "사진촬영 원본(사진작가 아카이브 1~5)",
+   "description": "커피머신과 정수기가 있는 공용 공간 (사진작가 촬영 원본 · 아카이브 5 · 4F6A0768)",
+   "tags": [
+    "공용부",
+    "커피머신",
+    "정수기",
+    "사진작가원본",
+    "아카이브5"
+   ],
+   "orientation": "가로",
+   "size": "1600x1067",
+   "url": "https://photos.instarhotel.com/photos/original-054.jpg"
   }
  ]
 }
